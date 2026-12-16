@@ -1,0 +1,29 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime logs
+error.log
+*.log
+
+# Local personal settings & secrets (NEVER commit)
+.twood_global_translator.json
+.vertex_desktop_translator.json
+.bridge-token
+.env
+.env.*
+*.secret
+*.token
+*.key
+*.pem
+*credentials*.json
+application_default_credentials.json
+service-account*.json
+
+# Internal work brief (contains local paths / legacy references)
+BRIEF-DESENSITIZE.md
